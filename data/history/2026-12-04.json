@@ -1,0 +1,386 @@
+{
+  "run_ts_ct": "2026-12-04 16:09:13 CT",
+  "provider": "yfinance",
+  "data_type": "delayed",
+  "version": "1.0.0",
+  "picks_count": 5,
+  "picks": [
+    {
+      "symbol": "CALY",
+      "last": 18.22,
+      "vwap": 17.83,
+      "hod": 18.24,
+      "lod": 17.19,
+      "near_hod": 0.9992,
+      "volume_so_far": 7831421,
+      "atr_1m": 0.0315,
+      "pct_change": 5.44,
+      "rvol": 3.95,
+      "orh": 17.49,
+      "orl": 17.19,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 18.17,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 17.19,
+      "vs_open": 5.99,
+      "is_green_since_open": true,
+      "shares_float": 151373136,
+      "market_cap": 3191707648,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          17.49,
+          17.49
+        ],
+        "stop": 17.19,
+        "target_1": 17.79,
+        "target_2": 18.09,
+        "target_3": 18.25,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $17.49. Stop below VWAP/ORL at $17.19. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 57,
+        "entry_price": 17.49,
+        "stop_price": 17.19,
+        "risk_per_share": 0.3,
+        "total_risk": 17.13,
+        "max_risk_percent": 3.0,
+        "profit_t1": 17.13,
+        "profit_t2": 34.26,
+        "profit_t3": 43.51,
+        "daily_goal": 20.0,
+        "meets_daily_goal": false
+      },
+      "score": 0.8437
+    },
+    {
+      "symbol": "S",
+      "last": 31.89,
+      "vwap": 31.15,
+      "hod": 32.3,
+      "lod": 28.65,
+      "near_hod": 0.9873,
+      "volume_so_far": 60588434,
+      "atr_1m": 0.1018,
+      "pct_change": 5.39,
+      "rvol": 5.65,
+      "orh": 31.79,
+      "orl": 28.65,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 31.8,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 29.21,
+      "vs_open": 9.17,
+      "is_green_since_open": true,
+      "shares_float": 311533389,
+      "market_cap": 11099286528,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          31.79,
+          31.81
+        ],
+        "stop": 28.64,
+        "target_1": 34.96,
+        "target_2": 38.11,
+        "target_3": 39.69,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $31.79. Stop below VWAP/ORL at $28.64. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 9,
+        "entry_price": 31.8,
+        "stop_price": 28.64,
+        "risk_per_share": 3.16,
+        "total_risk": 28.42,
+        "max_risk_percent": 3.0,
+        "profit_t1": 28.42,
+        "profit_t2": 56.84,
+        "profit_t3": 71.05,
+        "daily_goal": 20.0,
+        "meets_daily_goal": true
+      },
+      "score": 0.7884
+    },
+    {
+      "symbol": "ETON",
+      "last": 72.19,
+      "vwap": 70.86,
+      "hod": 72.66,
+      "lod": 67.85,
+      "near_hod": 0.9935,
+      "volume_so_far": 1381585,
+      "atr_1m": 0.2144,
+      "pct_change": 6.79,
+      "rvol": 2.39,
+      "orh": 68.99,
+      "orl": 67.85,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 72.15,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 67.95,
+      "vs_open": 6.24,
+      "is_green_since_open": true,
+      "shares_float": 22519136,
+      "market_cap": 2081254400,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          68.99,
+          69.02
+        ],
+        "stop": 67.83,
+        "target_1": 70.18,
+        "target_2": 71.36,
+        "target_3": 72.77,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $68.99. Stop below VWAP/ORL at $67.83. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 14,
+        "entry_price": 69.01,
+        "stop_price": 67.83,
+        "risk_per_share": 1.18,
+        "total_risk": 16.49,
+        "max_risk_percent": 3.0,
+        "profit_t1": 16.49,
+        "profit_t2": 32.97,
+        "profit_t3": 52.66,
+        "daily_goal": 20.0,
+        "meets_daily_goal": false
+      },
+      "score": 0.7858
+    },
+    {
+      "symbol": "NP",
+      "last": 27.41,
+      "vwap": 26.91,
+      "hod": 27.53,
+      "lod": 26.28,
+      "near_hod": 0.9956,
+      "volume_so_far": 7710554,
+      "atr_1m": 0.0562,
+      "pct_change": 5.02,
+      "rvol": 12.42,
+      "orh": 26.75,
+      "orl": 26.4,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 27.36,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 26.57,
+      "vs_open": 3.16,
+      "is_green_since_open": true,
+      "shares_float": 42096802,
+      "market_cap": 3780254720,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          26.75,
+          26.76
+        ],
+        "stop": 26.39,
+        "target_1": 27.11,
+        "target_2": 27.47,
+        "target_3": 27.65,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $26.75. Stop below VWAP/ORL at $26.39. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 37,
+        "entry_price": 26.75,
+        "stop_price": 26.39,
+        "risk_per_share": 0.36,
+        "total_risk": 13.31,
+        "max_risk_percent": 3.0,
+        "profit_t1": 13.31,
+        "profit_t2": 26.63,
+        "profit_t3": 33.29,
+        "daily_goal": 20.0,
+        "meets_daily_goal": false
+      },
+      "score": 0.7832
+    },
+    {
+      "symbol": "ATRC",
+      "last": 66.03,
+      "vwap": 64.5,
+      "hod": 67.23,
+      "lod": 55.35,
+      "near_hod": 0.9822,
+      "volume_so_far": 2077773,
+      "atr_1m": 0.2057,
+      "pct_change": 23.91,
+      "rvol": 2.03,
+      "orh": 62.34,
+      "orl": 55.35,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 65.84,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 56.51,
+      "vs_open": 16.85,
+      "is_green_since_open": true,
+      "shares_float": 48934786,
+      "market_cap": 3361889024,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          62.34,
+          62.37
+        ],
+        "stop": 55.33,
+        "target_1": 69.38,
+        "target_2": 76.41,
+        "target_3": 79.92,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $62.34. Stop below VWAP/ORL at $55.33. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 4,
+        "entry_price": 62.36,
+        "stop_price": 55.33,
+        "risk_per_share": 7.03,
+        "total_risk": 28.1,
+        "max_risk_percent": 3.0,
+        "profit_t1": 28.1,
+        "profit_t2": 56.21,
+        "profit_t3": 70.26,
+        "daily_goal": 20.0,
+        "meets_daily_goal": true
+      },
+      "score": 0.7221
+    }
+  ],
+  "leaderboard": [
+    {
+      "rank": 1,
+      "symbol": "CALY",
+      "score": 0.8437,
+      "pct_change": 5.44,
+      "rvol": 3.95,
+      "near_hod": 0.9992,
+      "above_vwap": true
+    },
+    {
+      "rank": 2,
+      "symbol": "S",
+      "score": 0.7884,
+      "pct_change": 5.39,
+      "rvol": 5.65,
+      "near_hod": 0.9873,
+      "above_vwap": true
+    },
+    {
+      "rank": 3,
+      "symbol": "ETON",
+      "score": 0.7858,
+      "pct_change": 6.79,
+      "rvol": 2.39,
+      "near_hod": 0.9935,
+      "above_vwap": true
+    },
+    {
+      "rank": 4,
+      "symbol": "NP",
+      "score": 0.7832,
+      "pct_change": 5.02,
+      "rvol": 12.42,
+      "near_hod": 0.9956,
+      "above_vwap": true
+    },
+    {
+      "rank": 5,
+      "symbol": "ATRC",
+      "score": 0.7221,
+      "pct_change": 23.91,
+      "rvol": 2.03,
+      "near_hod": 0.9822,
+      "above_vwap": true
+    },
+    {
+      "rank": 6,
+      "symbol": "DOCU",
+      "score": 0.6658,
+      "pct_change": 10.45,
+      "rvol": 3.18,
+      "near_hod": 0.9457,
+      "above_vwap": false
+    },
+    {
+      "rank": 7,
+      "symbol": "VSXY",
+      "score": 0.6184,
+      "pct_change": 9.84,
+      "rvol": 2.01,
+      "near_hod": 0.9802,
+      "above_vwap": false
+    },
+    {
+      "rank": 8,
+      "symbol": "AKAM",
+      "score": 0.6042,
+      "pct_change": 6.76,
+      "rvol": 1.28,
+      "near_hod": 0.9876,
+      "above_vwap": true
+    },
+    {
+      "rank": 9,
+      "symbol": "BHC",
+      "score": 0.5395,
+      "pct_change": 5.11,
+      "rvol": 2.55,
+      "near_hod": 0.9773,
+      "above_vwap": false
+    },
+    {
+      "rank": 10,
+      "symbol": "COO",
+      "score": 0.4911,
+      "pct_change": 4.41,
+      "rvol": 1.11,
+      "near_hod": 1.0,
+      "above_vwap": true
+    }
+  ]
+}

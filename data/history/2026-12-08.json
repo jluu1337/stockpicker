@@ -1,0 +1,387 @@
+{
+  "run_ts_ct": "2026-12-08 18:56:44 CT",
+  "provider": "yfinance",
+  "data_type": "delayed",
+  "version": "1.0.0",
+  "picks_count": 5,
+  "picks": [
+    {
+      "symbol": "UNFI",
+      "last": 55.44,
+      "vwap": 54.92,
+      "hod": 56.39,
+      "lod": 49.59,
+      "near_hod": 0.9832,
+      "volume_so_far": 1150238,
+      "atr_1m": 0.2141,
+      "pct_change": 13.96,
+      "rvol": 1.97,
+      "orh": 51.97,
+      "orl": 49.59,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 55.15,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 50.54,
+      "vs_open": 9.7,
+      "is_green_since_open": true,
+      "shares_float": 59155377,
+      "market_cap": 3326343936,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          51.97,
+          52.0
+        ],
+        "stop": 49.57,
+        "target_1": 54.41,
+        "target_2": 56.83,
+        "target_3": 58.04,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $51.97. Stop below VWAP/ORL at $49.57. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 12,
+        "entry_price": 51.99,
+        "stop_price": 49.57,
+        "risk_per_share": 2.42,
+        "total_risk": 29.03,
+        "max_risk_percent": 3.0,
+        "profit_t1": 29.03,
+        "profit_t2": 58.07,
+        "profit_t3": 72.59,
+        "daily_goal": 20.0,
+        "meets_daily_goal": true
+      },
+      "score": 0.77
+    },
+    {
+      "symbol": "OC",
+      "last": 131.17,
+      "vwap": 128.0,
+      "hod": 134.01,
+      "lod": 116.7,
+      "near_hod": 0.9788,
+      "volume_so_far": 3432326,
+      "atr_1m": 0.3982,
+      "pct_change": 9.48,
+      "rvol": 3.03,
+      "orh": 121.49,
+      "orl": 119.73,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 131.17,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 120.14,
+      "vs_open": 9.18,
+      "is_green_since_open": true,
+      "shares_float": 71658774,
+      "market_cap": 10120724480,
+      "levels": {
+        "setup_type": "First Pullback",
+        "buy_area": [
+          131.21,
+          131.29
+        ],
+        "stop": 131.09,
+        "target_1": 131.41,
+        "target_2": 131.57,
+        "target_3": 134.11,
+        "risk_reward": 1.0,
+        "explanation": "First Pullback: Trend continuation from pullback low $131.17. Stop below pullback at $131.09. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 7,
+        "entry_price": 131.25,
+        "stop_price": 131.09,
+        "risk_per_share": 0.16,
+        "total_risk": 1.12,
+        "max_risk_percent": 3.0,
+        "profit_t1": 1.12,
+        "profit_t2": 2.23,
+        "profit_t3": 20.02,
+        "daily_goal": 20.0,
+        "meets_daily_goal": false
+      },
+      "score": 0.6767
+    },
+    {
+      "symbol": "MOD",
+      "last": 204.58,
+      "vwap": 203.19,
+      "hod": 207.7,
+      "lod": 183.73,
+      "near_hod": 0.985,
+      "volume_so_far": 8331300,
+      "atr_1m": 0.5964,
+      "pct_change": 8.13,
+      "rvol": 4.06,
+      "orh": 193.9,
+      "orl": 190.21,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 204.33,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 193.42,
+      "vs_open": 5.77,
+      "is_green_since_open": true,
+      "shares_float": 52107977,
+      "market_cap": 10882494464,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          193.9,
+          193.99
+        ],
+        "stop": 190.15,
+        "target_1": 197.74,
+        "target_2": 201.53,
+        "target_3": 208.0,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $193.90. Stop below VWAP/ORL at $190.15. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 5,
+        "entry_price": 193.94,
+        "stop_price": 190.15,
+        "risk_per_share": 3.79,
+        "total_risk": 18.97,
+        "max_risk_percent": 3.0,
+        "profit_t1": 18.97,
+        "profit_t2": 37.94,
+        "profit_t3": 70.27,
+        "daily_goal": 20.0,
+        "meets_daily_goal": false
+      },
+      "score": 0.6667
+    },
+    {
+      "symbol": "EXTR",
+      "last": 30.6,
+      "vwap": 30.39,
+      "hod": 31.24,
+      "lod": 27.86,
+      "near_hod": 0.9795,
+      "volume_so_far": 3425817,
+      "atr_1m": 0.0946,
+      "pct_change": 9.48,
+      "rvol": 2.19,
+      "orh": 28.26,
+      "orl": 28.08,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 30.52,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 28.26,
+      "vs_open": 8.28,
+      "is_green_since_open": true,
+      "shares_float": 126987540,
+      "market_cap": 4013129472,
+      "levels": {
+        "setup_type": "First Pullback",
+        "buy_area": [
+          30.53,
+          30.55
+        ],
+        "stop": 30.5,
+        "target_1": 30.58,
+        "target_2": 30.61,
+        "target_3": 31.26,
+        "risk_reward": 1.0,
+        "explanation": "First Pullback: Trend continuation from pullback low $30.52. Stop below pullback at $30.50. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 32,
+        "entry_price": 30.54,
+        "stop_price": 30.5,
+        "risk_per_share": 0.04,
+        "total_risk": 1.21,
+        "max_risk_percent": 3.0,
+        "profit_t1": 1.21,
+        "profit_t2": 2.42,
+        "profit_t3": 23.19,
+        "daily_goal": 20.0,
+        "meets_daily_goal": false
+      },
+      "score": 0.6433
+    },
+    {
+      "symbol": "CHTR",
+      "last": 178.36,
+      "vwap": 178.16,
+      "hod": 184.0,
+      "lod": 166.67,
+      "near_hod": 0.9693,
+      "volume_so_far": 5283038,
+      "atr_1m": 0.5016,
+      "pct_change": 12.18,
+      "rvol": 1.68,
+      "orh": 173.81,
+      "orl": 166.67,
+      "above_vwap": true,
+      "vwap_cross": true,
+      "pullback_low": null,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 167.39,
+      "vs_open": 6.55,
+      "is_green_since_open": true,
+      "shares_float": 110553622,
+      "market_cap": 31941005312,
+      "levels": {
+        "setup_type": "VWAP Reclaim",
+        "buy_area": [
+          178.16,
+          178.26
+        ],
+        "stop": 178.03,
+        "target_1": 178.38,
+        "target_2": 178.56,
+        "target_3": 184.0,
+        "risk_reward": 1.0,
+        "explanation": "VWAP Reclaim: Price reclaimed VWAP $178.16 from below. Stop below VWAP at $178.03. Targeting 1R/2R/HOD retest.",
+        "risk_flags": [
+          "not_near_hod",
+          "large_cap"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 5,
+        "entry_price": 178.21,
+        "stop_price": 178.03,
+        "risk_per_share": 0.18,
+        "total_risk": 0.88,
+        "max_risk_percent": 3.0,
+        "profit_t1": 0.88,
+        "profit_t2": 1.76,
+        "profit_t3": 28.97,
+        "daily_goal": 20.0,
+        "meets_daily_goal": false
+      },
+      "score": 0.6333
+    }
+  ],
+  "leaderboard": [
+    {
+      "rank": 1,
+      "symbol": "UNFI",
+      "score": 0.77,
+      "pct_change": 13.96,
+      "rvol": 1.97,
+      "near_hod": 0.9832,
+      "above_vwap": true
+    },
+    {
+      "rank": 2,
+      "symbol": "OC",
+      "score": 0.6767,
+      "pct_change": 9.48,
+      "rvol": 3.03,
+      "near_hod": 0.9788,
+      "above_vwap": true
+    },
+    {
+      "rank": 3,
+      "symbol": "MOD",
+      "score": 0.6667,
+      "pct_change": 8.13,
+      "rvol": 4.06,
+      "near_hod": 0.985,
+      "above_vwap": true
+    },
+    {
+      "rank": 4,
+      "symbol": "EXTR",
+      "score": 0.6433,
+      "pct_change": 9.48,
+      "rvol": 2.19,
+      "near_hod": 0.9795,
+      "above_vwap": true
+    },
+    {
+      "rank": 5,
+      "symbol": "CHTR",
+      "score": 0.6333,
+      "pct_change": 12.18,
+      "rvol": 1.68,
+      "near_hod": 0.9693,
+      "above_vwap": true
+    },
+    {
+      "rank": 6,
+      "symbol": "MANU",
+      "score": 0.6233,
+      "pct_change": 12.56,
+      "rvol": 12.06,
+      "near_hod": 0.9336,
+      "above_vwap": false
+    },
+    {
+      "rank": 7,
+      "symbol": "RBRK",
+      "score": 0.62,
+      "pct_change": 8.87,
+      "rvol": 1.96,
+      "near_hod": 0.9864,
+      "above_vwap": true
+    },
+    {
+      "rank": 8,
+      "symbol": "FSLY",
+      "score": 0.5233,
+      "pct_change": 8.89,
+      "rvol": 0.81,
+      "near_hod": 0.9889,
+      "above_vwap": true
+    },
+    {
+      "rank": 9,
+      "symbol": "LFTO",
+      "score": 0.52,
+      "pct_change": 5.82,
+      "rvol": 1.52,
+      "near_hod": 0.9924,
+      "above_vwap": true
+    },
+    {
+      "rank": 10,
+      "symbol": "TTD",
+      "score": 0.5067,
+      "pct_change": 8.25,
+      "rvol": 0.69,
+      "near_hod": 0.9997,
+      "above_vwap": true
+    }
+  ]
+}

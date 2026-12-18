@@ -1,0 +1,387 @@
+{
+  "run_ts_ct": "2026-12-18 13:14:45 CT",
+  "provider": "yfinance",
+  "data_type": "delayed",
+  "version": "1.0.0",
+  "picks_count": 5,
+  "picks": [
+    {
+      "symbol": "IQMX",
+      "last": 15.37,
+      "vwap": 14.22,
+      "hod": 15.39,
+      "lod": 12.41,
+      "near_hod": 0.9987,
+      "volume_so_far": 3638640,
+      "atr_1m": 0.0711,
+      "pct_change": 15.22,
+      "rvol": 8.13,
+      "orh": 13.27,
+      "orl": 12.96,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 15.21,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 13.23,
+      "vs_open": 16.18,
+      "is_green_since_open": true,
+      "shares_float": 124531230,
+      "market_cap": 3084726784,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          13.27,
+          13.28
+        ],
+        "stop": 12.95,
+        "target_1": 13.6,
+        "target_2": 13.92,
+        "target_3": 15.43,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $13.27. Stop below VWAP/ORL at $12.95. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 75,
+        "entry_price": 13.28,
+        "stop_price": 12.95,
+        "risk_per_share": 0.32,
+        "total_risk": 24.18,
+        "max_risk_percent": 3.0,
+        "profit_t1": 24.18,
+        "profit_t2": 48.37,
+        "profit_t3": 161.26,
+        "daily_goal": 20.0,
+        "meets_daily_goal": true
+      },
+      "score": 0.9723
+    },
+    {
+      "symbol": "QNT",
+      "last": 66.62,
+      "vwap": 64.77,
+      "hod": 66.89,
+      "lod": 58.41,
+      "near_hod": 0.996,
+      "volume_so_far": 3463056,
+      "atr_1m": 0.1713,
+      "pct_change": 17.91,
+      "rvol": 1.21,
+      "orh": 61.68,
+      "orl": 58.41,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 66.45,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 58.41,
+      "vs_open": 14.06,
+      "is_green_since_open": true,
+      "shares_float": 43290096,
+      "market_cap": 17847113728,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          61.68,
+          61.7
+        ],
+        "stop": 58.39,
+        "target_1": 64.99,
+        "target_2": 68.28,
+        "target_3": 69.93,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $61.68. Stop below VWAP/ORL at $58.39. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 9,
+        "entry_price": 61.69,
+        "stop_price": 58.39,
+        "risk_per_share": 3.3,
+        "total_risk": 29.67,
+        "max_risk_percent": 3.0,
+        "profit_t1": 29.67,
+        "profit_t2": 59.34,
+        "profit_t3": 74.17,
+        "daily_goal": 20.0,
+        "meets_daily_goal": true
+      },
+      "score": 0.8541
+    },
+    {
+      "symbol": "RGTI",
+      "last": 12.78,
+      "vwap": 12.39,
+      "hod": 12.88,
+      "lod": 10.98,
+      "near_hod": 0.9926,
+      "volume_so_far": 18105483,
+      "atr_1m": 0.0277,
+      "pct_change": 16.65,
+      "rvol": 0.99,
+      "orh": 11.61,
+      "orl": 10.98,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 12.78,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 11.03,
+      "vs_open": 15.91,
+      "is_green_since_open": true,
+      "shares_float": 337007124,
+      "market_cap": 4384674304,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          11.61,
+          11.61
+        ],
+        "stop": 10.98,
+        "target_1": 12.24,
+        "target_2": 12.87,
+        "target_3": 13.19,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $11.61. Stop below VWAP/ORL at $10.98. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 47,
+        "entry_price": 11.61,
+        "stop_price": 10.98,
+        "risk_per_share": 0.63,
+        "total_risk": 29.66,
+        "max_risk_percent": 3.0,
+        "profit_t1": 29.66,
+        "profit_t2": 59.32,
+        "profit_t3": 74.15,
+        "daily_goal": 20.0,
+        "meets_daily_goal": true
+      },
+      "score": 0.7541
+    },
+    {
+      "symbol": "IONQ",
+      "last": 36.24,
+      "vwap": 35.39,
+      "hod": 36.42,
+      "lod": 32.0,
+      "near_hod": 0.9951,
+      "volume_so_far": 23878700,
+      "atr_1m": 0.0638,
+      "pct_change": 13.68,
+      "rvol": 0.89,
+      "orh": 34.14,
+      "orl": 32.0,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 36.21,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 32.16,
+      "vs_open": 12.69,
+      "is_green_since_open": true,
+      "shares_float": 429474334,
+      "market_cap": 16784096256,
+      "levels": {
+        "setup_type": "ORB Breakout",
+        "buy_area": [
+          34.14,
+          34.15
+        ],
+        "stop": 31.99,
+        "target_1": 36.3,
+        "target_2": 38.45,
+        "target_3": 39.52,
+        "risk_reward": 1.0,
+        "explanation": "ORB Breakout: Price broke above Opening Range High $34.14. Stop below VWAP/ORL at $31.99. Targeting 1R/2R/HOD extension.",
+        "risk_flags": [
+          "overextended_atr"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 13,
+        "entry_price": 34.14,
+        "stop_price": 31.99,
+        "risk_per_share": 2.15,
+        "total_risk": 27.97,
+        "max_risk_percent": 3.0,
+        "profit_t1": 27.97,
+        "profit_t2": 55.93,
+        "profit_t3": 69.91,
+        "daily_goal": 20.0,
+        "meets_daily_goal": true
+      },
+      "score": 0.7245
+    },
+    {
+      "symbol": "LEGN",
+      "last": 20.39,
+      "vwap": 20.14,
+      "hod": 21.45,
+      "lod": 17.88,
+      "near_hod": 0.9506,
+      "volume_so_far": 6491977,
+      "atr_1m": 0.0748,
+      "pct_change": 12.84,
+      "rvol": 2.48,
+      "orh": 18.12,
+      "orl": 17.88,
+      "above_vwap": true,
+      "vwap_cross": false,
+      "pullback_low": 20.19,
+      "source": "day_gainers",
+      "type_unknown": false,
+      "is_etf": false,
+      "is_otc": false,
+      "open_price": 17.99,
+      "vs_open": 13.34,
+      "is_green_since_open": true,
+      "shares_float": 91000564,
+      "market_cap": 3945329920,
+      "levels": {
+        "setup_type": "No clean setup",
+        "buy_area": [
+          20.14,
+          20.15
+        ],
+        "stop": 20.12,
+        "target_1": 20.17,
+        "target_2": 20.19,
+        "target_3": null,
+        "risk_reward": 1.0,
+        "explanation": "No clean setup: Conservative VWAP-based entry. Price $20.39 above VWAP $20.14. Limited to 1R/2R targets.",
+        "risk_flags": [
+          "overextended_atr",
+          "not_near_hod"
+        ]
+      },
+      "position": {
+        "capital": 1000.0,
+        "shares": 49,
+        "entry_price": 20.15,
+        "stop_price": 20.12,
+        "risk_per_share": 0.02,
+        "total_risk": 1.19,
+        "max_risk_percent": 3.0,
+        "profit_t1": 1.19,
+        "profit_t2": 2.38,
+        "profit_t3": null,
+        "daily_goal": 20.0,
+        "meets_daily_goal": false
+      },
+      "score": 0.6314
+    }
+  ],
+  "leaderboard": [
+    {
+      "rank": 1,
+      "symbol": "IQMX",
+      "score": 0.9723,
+      "pct_change": 15.22,
+      "rvol": 8.13,
+      "near_hod": 0.9987,
+      "above_vwap": true
+    },
+    {
+      "rank": 2,
+      "symbol": "QNT",
+      "score": 0.8541,
+      "pct_change": 17.91,
+      "rvol": 1.21,
+      "near_hod": 0.996,
+      "above_vwap": true
+    },
+    {
+      "rank": 3,
+      "symbol": "RGTI",
+      "score": 0.7541,
+      "pct_change": 16.65,
+      "rvol": 0.99,
+      "near_hod": 0.9926,
+      "above_vwap": true
+    },
+    {
+      "rank": 4,
+      "symbol": "IONQ",
+      "score": 0.7245,
+      "pct_change": 13.68,
+      "rvol": 0.89,
+      "near_hod": 0.9951,
+      "above_vwap": true
+    },
+    {
+      "rank": 5,
+      "symbol": "LEGN",
+      "score": 0.6314,
+      "pct_change": 12.84,
+      "rvol": 2.48,
+      "near_hod": 0.9506,
+      "above_vwap": true
+    },
+    {
+      "rank": 6,
+      "symbol": "RDDT",
+      "score": 0.6223,
+      "pct_change": 10.93,
+      "rvol": 0.76,
+      "near_hod": 0.9926,
+      "above_vwap": true
+    },
+    {
+      "rank": 7,
+      "symbol": "QBTS",
+      "score": 0.62,
+      "pct_change": 10.55,
+      "rvol": 1.61,
+      "near_hod": 0.9782,
+      "above_vwap": true
+    },
+    {
+      "rank": 8,
+      "symbol": "ATEN",
+      "score": 0.595,
+      "pct_change": 8.47,
+      "rvol": 1.37,
+      "near_hod": 0.9912,
+      "above_vwap": true
+    },
+    {
+      "rank": 9,
+      "symbol": "LIFE",
+      "score": 0.5723,
+      "pct_change": 8.32,
+      "rvol": 1.23,
+      "near_hod": 0.9913,
+      "above_vwap": true
+    },
+    {
+      "rank": 10,
+      "symbol": "NCLH",
+      "score": 0.5541,
+      "pct_change": 7.36,
+      "rvol": 1.39,
+      "near_hod": 0.9923,
+      "above_vwap": true
+    }
+  ]
+}
